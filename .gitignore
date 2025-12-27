@@ -1,0 +1,5 @@
+logs/
+mlruns
+venv/
+mlflow.db
+Colorectal_Cancer_App.egg-info

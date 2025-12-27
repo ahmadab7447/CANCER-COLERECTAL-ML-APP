@@ -1,0 +1,11 @@
+numpy
+pandas
+joblib
+setuptools
+scikit-learn
+Flask
+matplotlib
+seaborn
+mlflow
+kfp
+ipykernel
