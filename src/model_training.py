@@ -8,6 +8,9 @@ from src.custom_exceptions import CustomException
 
 import mlflow
 import mlflow.sklearn
+import dagshub
+dagshub.init(repo_owner='ahmadab2765', repo_name='CANCER-COLERECTAL-ML-APP', mlflow=True)
+
 
 logger = get_logger(__name__)
 
